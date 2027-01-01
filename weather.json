@@ -1,0 +1,106 @@
+{
+  "date": {
+    "day": 26,
+    "month": "Mélune",
+    "year": 2000
+  },
+  "unit": "F",
+  "regions": {
+    "Cassire": {
+      "low": 31,
+      "high": 72,
+      "precipitation": "Strong rainfall",
+      "clouds": "Gray, highly overcast",
+      "wind": "Fresh gale",
+      "direction": "ENE"
+    },
+    "Aldfort Ridge": {
+      "low": 5,
+      "high": 53,
+      "precipitation": "Heavy snowfall",
+      "clouds": "Dark storm clouds",
+      "wind": "Calm",
+      "direction": "ENE"
+    },
+    "Whitehurst": {
+      "low": -46,
+      "high": 10,
+      "precipitation": "Blizzard",
+      "clouds": "Dark storm clouds",
+      "wind": "Calm",
+      "direction": "ENE"
+    },
+    "Wintercrest": {
+      "low": -11,
+      "high": 44,
+      "precipitation": "Heavy snowfall",
+      "clouds": "Dark storm clouds",
+      "wind": "Calm",
+      "direction": "ENE"
+    },
+    "Greycliff Plateau": {
+      "low": 31,
+      "high": 68,
+      "precipitation": "Pounding rain",
+      "clouds": "Dark storm clouds",
+      "wind": "Calm",
+      "direction": "ENE"
+    },
+    "Lormarsh": {
+      "low": 54,
+      "high": 86,
+      "precipitation": "Pounding rain",
+      "clouds": "Dark storm clouds",
+      "wind": "Fresh gale",
+      "direction": "ENE"
+    },
+    "Heaven's Bridge": {
+      "low": 31,
+      "high": 71,
+      "precipitation": "Pounding rain",
+      "clouds": "Dark storm clouds",
+      "wind": "Calm",
+      "direction": "ENE"
+    },
+    "Sagolii Desert": {
+      "low": 43,
+      "high": 99,
+      "precipitation": "None",
+      "clouds": "Gray, slightly overcast",
+      "wind": "Moderate breeze",
+      "direction": "SSW"
+    },
+    "Gustiban": {
+      "low": 33,
+      "high": 87,
+      "precipitation": "None",
+      "clouds": "Gray, slightly overcast",
+      "wind": "Fresh breeze",
+      "direction": "SSW"
+    },
+    "Valeston Downs": {
+      "low": 33,
+      "high": 75,
+      "precipitation": "Pounding rain",
+      "clouds": "Dark storm clouds",
+      "wind": "Strong gale",
+      "direction": "ENE"
+    },
+    "Saruta": {
+      "low": 59,
+      "high": 93,
+      "precipitation": "Pounding rain",
+      "clouds": "Dark storm clouds",
+      "wind": "Strong gale",
+      "direction": "ENE"
+    },
+    "Jade Jungle": {
+      "low": 69,
+      "high": 91,
+      "precipitation": "Pounding rain",
+      "clouds": "Dark storm clouds",
+      "wind": "Strong breeze",
+      "direction": "ENE"
+    }
+  }
+}
