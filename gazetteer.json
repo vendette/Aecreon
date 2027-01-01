@@ -9,7 +9,7 @@
         {
           "name": "Johanna Feldmere",
           "id": "johanna-feldmere",
-          "title": "Saint of Burial and Unclaimed Bodies"
+          "title": "Saint of the Unclaimed Dead"
         }
       ]
     }
@@ -24,27 +24,27 @@
         {
           "name": "Vincenzo Marchet",
           "id": "vincenzo-marchet",
-          "title": "Saint of Cultural Memory and Performative History"
+          "title": "Saint of Historical Storytelling"
         },
         {
           "name": "Bella Marovant",
           "id": "bella-marovant",
-          "title": "Saint of Obedience and Loyalty"
+          "title": "Saint of Military Loyalty"
         },
         {
           "name": "Rocan Ithilmar",
           "id": "rocan-ithilmar",
-          "title": "Saint of Arcane Discipline and Tradition"
+          "title": "Saint of Arcane Tradition"
         },
         {
           "name": "Shara Elenwe",
           "id": "shara-elenwe",
-          "title": "Saint of Art and Cultural Expression"
+          "title": "Saint of Song and Story"
         },
         {
           "name": "Valralei Thandoriel",
           "id": "valralei-thandoriel",
-          "title": "Saint of Craft and Creation"
+          "title": "Saint of Architecture and Craft"
         }
       ]
     }
@@ -69,7 +69,7 @@
         {
           "name": "Beral Tideborne",
           "id": "beral-tideborne",
-          "title": "Saint of Maritime Endurance"
+          "title": "Saint of Mariners in Peril"
         }
       ]
     }
@@ -84,7 +84,7 @@
         {
           "name": "Aedmaer Caeltharyn",
           "id": "aedmaer-caeltharyn",
-          "title": "Saint of Warfare and Command Discipline"
+          "title": "Saint of Battlefield Command"
         }
       ]
     }
@@ -127,7 +127,7 @@
         {
           "name": "Beral Tideborne",
           "id": "beral-tideborne",
-          "title": "Saint of Maritime Endurance"
+          "title": "Saint of Mariners in Peril"
         }
       ]
     }
@@ -172,7 +172,7 @@
         {
           "name": "Volkmar Tethryn",
           "id": "volkmar-tethryn",
-          "title": "Saint of Responsible Indulgence and Embodied Pleasure"
+          "title": "Saint of Feasts and Revelry"
         }
       ]
     }
@@ -202,7 +202,7 @@
         {
           "name": "Nona Belestra",
           "id": "nona-belestra",
-          "title": "Saint of Pregnancy and Fertility"
+          "title": "Saint of Midwives and Childbirth"
         }
       ]
     }
@@ -232,7 +232,7 @@
         {
           "name": "Ysabella Thorne",
           "id": "ysabella-thorne",
-          "title": "Saint of Creative Insight and Responsible Innovation"
+          "title": "Saint of Careful Invention"
         },
         {
           "name": "Onngur Breakchain",
@@ -247,7 +247,7 @@
         {
           "name": "Tazrek Ledger-Bearer",
           "id": "tazrek-ledger-bearer",
-          "title": "Saint of Historical Record"
+          "title": "Saint of Historical Truth"
         }
       ]
     }
@@ -262,7 +262,7 @@
         {
           "name": "Orlena Blackforge",
           "id": "orlena-blackforge",
-          "title": "Saint of Industrial Ascent"
+          "title": "Saint of Apprentices and Artisans"
         }
       ]
     }
@@ -290,7 +290,7 @@
         {
           "name": "Caedryn Vale",
           "id": "caedryn-vale",
-          "title": "Saint of Arcane Ethics and Restraint"
+          "title": "Saint of Arcane Restraint"
         }
       ]
     }
@@ -368,7 +368,7 @@
         {
           "name": "Norum",
           "id": "norum",
-          "title": "Saint of Cartography and Coastal Survey"
+          "title": "Saint of Cartography and Coastal Navigation"
         }
       ]
     }
@@ -415,7 +415,7 @@
         {
           "name": "Ithunn Seraviel",
           "id": "ithunn-seraviel",
-          "title": "Saint of Aetheric Calibration and Stability"
+          "title": "Saint of Ritual Stability"
         },
         {
           "name": "Zikomo Ashara",
@@ -425,27 +425,27 @@
         {
           "name": "Jessenia Morcant",
           "id": "jessenia-morcant",
-          "title": "Saint of Happiness and Acceptance"
+          "title": "Saint of Fellowship"
         },
         {
           "name": "Rocan Ithilmar",
           "id": "rocan-ithilmar",
-          "title": "Saint of Arcane Discipline and Tradition"
+          "title": "Saint of Arcane Tradition"
         },
         {
           "name": "Shara Elenwe",
           "id": "shara-elenwe",
-          "title": "Saint of Art and Cultural Expression"
+          "title": "Saint of Song and Story"
         },
         {
           "name": "Valmic Tenderscript",
           "id": "valmic-tenderscript",
-          "title": "Saint of Scholarly Order and Arcane Librarianship"
+          "title": "Saint of Librarians and Archives"
         },
         {
           "name": "Senra Coilwright",
           "id": "senra-coilwright",
-          "title": "Saint of Harmonic Infrastructure and Ecological Integration"
+          "title": "Saint of Lanterns and Living Cities"
         }
       ]
     }
@@ -460,7 +460,7 @@
         {
           "name": "Archibald Crane",
           "id": "archibald-crane",
-          "title": "Saint of Literacy and Accessible Record"
+          "title": "Saint of Literacy"
         }
       ]
     }
@@ -582,12 +582,12 @@
         {
           "name": "Contesilo Varran",
           "id": "contesilo-varran",
-          "title": "Saint of Vitality and Athletic Excellence"
+          "title": "Saint of Athletics"
         },
         {
           "name": "Shara Elenwe",
           "id": "shara-elenwe",
-          "title": "Saint of Art and Cultural Expression"
+          "title": "Saint of Song and Story"
         }
       ]
     }
@@ -625,12 +625,12 @@
         {
           "name": "Archibald Crane",
           "id": "archibald-crane",
-          "title": "Saint of Literacy and Accessible Record"
+          "title": "Saint of Literacy"
         },
         {
           "name": "Contesilo Varran",
           "id": "contesilo-varran",
-          "title": "Saint of Vitality and Athletic Excellence"
+          "title": "Saint of Athletics"
         }
       ]
     }
@@ -657,12 +657,12 @@
         {
           "name": "Ásbjórn Valemyr",
           "id": "asbjorn-valemyr",
-          "title": "Saint of Magical Theory and Arcane Mastery"
+          "title": "Saint of Arcane Study"
         },
         {
           "name": "Cenn Fáelad",
           "id": "cenn-faelad",
-          "title": "Saint of Destructive Correction"
+          "title": "Saint of Necessary Destruction"
         }
       ]
     }
@@ -742,7 +742,7 @@
         {
           "name": "Sylvara Nythael",
           "id": "sylvara-nythael",
-          "title": "Saint of Sacred Groves and Living Harmony"
+          "title": "Saint of Sacred Groves"
         }
       ]
     }
@@ -769,7 +769,7 @@
         {
           "name": "Tovin Rootshadow",
           "id": "tovin-rootshadow",
-          "title": "Saint of Enclave Preservation and Adaptive Survival"
+          "title": "Saint of Hidden Communities"
         }
       ]
     }
@@ -855,17 +855,17 @@
         {
           "name": "Gromvar Ironvein",
           "id": "gromvar-ironvein",
-          "title": "Saint of Master Smithing and Metallurgical Perfection"
+          "title": "Saint of Master Smiths"
         },
         {
           "name": "Karra Stonebound",
           "id": "karra-stonebound",
-          "title": "Saint of Oath Law and Clan Arbitration"
+          "title": "Saint of Clan Oaths"
         },
         {
           "name": "Branik Goldward",
           "id": "branik-goldward",
-          "title": "Saint of Sovereign Craft and Political Stewardship"
+          "title": "Saint of Dwarven Trade and Independence"
         }
       ]
     }
@@ -880,7 +880,7 @@
         {
           "name": "Gromvar Ironvein",
           "id": "gromvar-ironvein",
-          "title": "Saint of Master Smithing and Metallurgical Perfection"
+          "title": "Saint of Master Smiths"
         }
       ]
     }
@@ -901,7 +901,7 @@
         {
           "name": "Thrainis Frostmantle",
           "id": "thrainis-frostmantle",
-          "title": "Saint of Endurance and Environmental Survival"
+          "title": "Saint of Winter Survival"
         }
       ]
     }
@@ -922,22 +922,22 @@
         {
           "name": "Almaric Vellor",
           "id": "almaric-vellor",
-          "title": "Saint of Institutional Education and Scholarly Discipline"
+          "title": "Saint of Teachers and Scholars"
         },
         {
           "name": "Suzanne Valcourt",
           "id": "suzanne-valcourt",
-          "title": "Saint of Ethical Commerce and Trade Networks"
+          "title": "Saint of Fair Trade"
         },
         {
           "name": "Cecilia Virel",
           "id": "cecilia-virel",
-          "title": "Saint of Peaceful Passing and Gentle Transition"
+          "title": "Saint of Peaceful Passing"
         },
         {
           "name": "Dravien Halcor",
           "id": "dravien-halcor",
-          "title": "Saint of Structured Medicine and Clinical Practice"
+          "title": "Saint of Physicians and Surgeons"
         },
         {
           "name": "Valentina Ardelion",
@@ -952,7 +952,7 @@
         {
           "name": "Kumari Venshal",
           "id": "kumari-venshal",
-          "title": "Saint of Storm Patterning"
+          "title": "Saint of Storm Warnings"
         },
         {
           "name": "Eamonn Blackcloak",
@@ -967,17 +967,17 @@
         {
           "name": "Kaelor Vexanth",
           "id": "kaelor-vexanth",
-          "title": "Saint of Diplomatic Accord"
+          "title": "Saint of Diplomacy"
         },
         {
           "name": "Branik Goldward",
           "id": "branik-goldward",
-          "title": "Saint of Sovereign Craft and Political Stewardship"
+          "title": "Saint of Dwarven Trade and Independence"
         },
         {
           "name": "Meridel Finchgear",
           "id": "meridel-finchgear",
-          "title": "Saint of Diplomatic Mediation and Administrative Precision"
+          "title": "Saint of Treaty-Keepers"
         }
       ]
     }
