@@ -3,25 +3,91 @@
     "population": 5214,
     "populationLabel": "5,214",
     "authority": "Kingdom of Miraude · House Vuronwë",
-    "bio": "Before Miraude united Cassire, Aubret was a market for the old elven clans of the western plains. The descendants of those clans still live in the town's older neighborhoods. Grain from the surrounding fields fills its storehouses, feeding Doveport and the estates around Roselake. Vuronwë Castle stands in the distance beyond the granaries."
+    "bio": "Before Miraude united Cassire, Aubret was a market for the old elven clans of the western plains. The descendants of those clans still live in the town's older neighborhoods. Grain from the surrounding fields fills its storehouses, feeding Doveport and the estates around Roselake. Vuronwë Castle stands in the distance beyond the granaries.",
+    "heritage": {
+      "saints": [
+        {
+          "name": "Johanna Feldmere",
+          "id": "johanna-feldmere",
+          "title": "Saint of Burial and Unclaimed Bodies"
+        }
+      ]
+    }
   },
   "Az'Helo": {
     "population": 120000,
     "populationLabel": "120,000",
     "authority": "Kingdom of Miraude · Royal capital",
-    "bio": "Hidden among the great trees of the Okapi Forest is Az'Helo, the largest city in Aecreon and the seat of Miraude's royal court. Its tall stone walls are decorated with the kind of intricate elven stonework that has taken centuries to perfect. Inside, knights, scholars and merchants share the streets with members of the kingdom's oldest noble houses, many of whom maintain private residences here while their ancestral estates lie elsewhere in Cassire."
+    "bio": "Hidden among the great trees of the Okapi Forest is Az'Helo, the largest city in Aecreon and the seat of Miraude's royal court. Its tall stone walls are decorated with the kind of intricate elven stonework that has taken centuries to perfect. Inside, knights, scholars and merchants share the streets with members of the kingdom's oldest noble houses, many of whom maintain private residences here while their ancestral estates lie elsewhere in Cassire.",
+    "heritage": {
+      "saints": [
+        {
+          "name": "Vincenzo Marchet",
+          "id": "vincenzo-marchet",
+          "title": "Saint of Cultural Memory and Performative History"
+        },
+        {
+          "name": "Bella Marovant",
+          "id": "bella-marovant",
+          "title": "Saint of Obedience and Loyalty"
+        },
+        {
+          "name": "Rocan Ithilmar",
+          "id": "rocan-ithilmar",
+          "title": "Saint of Arcane Discipline and Tradition"
+        },
+        {
+          "name": "Shara Elenwe",
+          "id": "shara-elenwe",
+          "title": "Saint of Art and Cultural Expression"
+        },
+        {
+          "name": "Valralei Thandoriel",
+          "id": "valralei-thandoriel",
+          "title": "Saint of Craft and Creation"
+        }
+      ]
+    }
   },
   "Caershire": {
     "population": 11692,
     "populationLabel": "11,692",
     "authority": "Kingdom of Miraude · House Dussart",
-    "bio": "Ships arriving from the Kozam Sea bring fine cloth, jewelry and other foreign goods into Caershire. From the docks, covered merchant lanes lead to Draperie, where dyers, tailors and leatherworkers prepare goods for the rest of the kingdom. High above the commercial streets stands Château Dussart. Its towers can be seen from ships approaching the harbor."
+    "bio": "Ships arriving from the Kozam Sea bring fine cloth, jewelry and other foreign goods into Caershire. From the docks, covered merchant lanes lead to Draperie, where dyers, tailors and leatherworkers prepare goods for the rest of the kingdom. High above the commercial streets stands Château Dussart. Its towers can be seen from ships approaching the harbor.",
+    "heritage": {
+      "saints": [
+        {
+          "name": "Joord Malrec",
+          "id": "joord-malrec",
+          "title": "Saint of Murder and Assassination"
+        },
+        {
+          "name": "Torill Greenmantle",
+          "id": "torill-greenmantle",
+          "title": "Saint of Agriculture"
+        },
+        {
+          "name": "Beral Tideborne",
+          "id": "beral-tideborne",
+          "title": "Saint of Maritime Endurance"
+        }
+      ]
+    }
   },
   "Cormet": {
     "population": 3104,
     "populationLabel": "3,104",
     "authority": "Kingdom of Miraude · House Caeltharyn",
-    "bio": "Cormet was founded by retired Miraudian soldiers who made a home on the southern shore of Cormoor Lake. Their descendants still fish the lake and gather about the old parade ground, now the heart of the town. Travelers heading into the dangerous country north of the lake often make their final preparations here, beneath the walls of Caeltharyn Keep."
+    "bio": "Cormet was founded by retired Miraudian soldiers who made a home on the southern shore of Cormoor Lake. Their descendants still fish the lake and gather about the old parade ground, now the heart of the town. Travelers heading into the dangerous country north of the lake often make their final preparations here, beneath the walls of Caeltharyn Keep.",
+    "heritage": {
+      "saints": [
+        {
+          "name": "Aedmaer Caeltharyn",
+          "id": "aedmaer-caeltharyn",
+          "title": "Saint of Warfare and Command Discipline"
+        }
+      ]
+    }
   },
   "Courrel": {
     "population": 1587,
@@ -33,13 +99,38 @@
     "population": 22038,
     "populationLabel": "22,038",
     "authority": "Kingdom of Miraude · House Nimrethil",
-    "bio": "The air around Doveport's harbor is thick with sea salt and the smell of tar and timber. Its Old Basin is still used by descendants of the fishermen who lived here long before Miraudian rule. Ropeworks, sailmakers and shipwrights occupy the commercial waterfront, while the Crown maintains its own naval yards. Above the town, Roselle Abbey looks out toward the estuary."
+    "bio": "The air around Doveport's harbor is thick with sea salt and the smell of tar and timber. Its Old Basin is still used by descendants of the fishermen who lived here long before Miraudian rule. Ropeworks, sailmakers and shipwrights occupy the commercial waterfront, while the Crown maintains its own naval yards. Above the town, Roselle Abbey looks out toward the estuary.",
+    "heritage": {
+      "shrines": [
+        {
+          "name": "Roselle Abbey",
+          "description": "House Nimrethil's religious compound",
+          "patrons": []
+        }
+      ],
+      "saints": [
+        {
+          "name": "Isaac Thorneveil",
+          "id": "isaac-thorneveil",
+          "title": "Saint of Watchfulness"
+        }
+      ]
+    }
   },
   "Estuaire": {
     "population": 3228,
     "populationLabel": "3,228",
     "authority": "Kingdom of Miraude · House d'Aumegard",
-    "bio": "Most sailors from beyond Miraude know Estuaire as Port Kelda. At the mouth of the river, freshwater fishermen bring their boats into Lebac while sea-going vessels enter the Point. The two landings are connected by Market Road. The monumental Pont de Kelda carries travelers across the river, and the town's ancient fishing rights are still honored to this day."
+    "bio": "Most sailors from beyond Miraude know Estuaire as Port Kelda. At the mouth of the river, freshwater fishermen bring their boats into Lebac while sea-going vessels enter the Point. The two landings are connected by Market Road. The monumental Pont de Kelda carries travelers across the river, and the town's ancient fishing rights are still honored to this day.",
+    "heritage": {
+      "saints": [
+        {
+          "name": "Beral Tideborne",
+          "id": "beral-tideborne",
+          "title": "Saint of Maritime Endurance"
+        }
+      ]
+    }
   },
   "Golden Bend": {
     "population": 6549,
@@ -75,37 +166,106 @@
     "population": 3180,
     "populationLabel": "3,180",
     "authority": "Kingdom of Miraude · House Sercroix",
-    "bio": "The outer bailey of Roselake Castle has become a busy lakeside market, surrounded by the old walls that once protected the town. Fishermen and boat crews work along Lake Street, while the castle's inner grounds remain under the authority of House Sercroix. Eagle-eyed travelers may still recognize the architecture of its former owners, House Fauconnet."
+    "bio": "The outer bailey of Roselake Castle has become a busy lakeside market, surrounded by the old walls that once protected the town. Fishermen and boat crews work along Lake Street, while the castle's inner grounds remain under the authority of House Sercroix. Eagle-eyed travelers may still recognize the architecture of its former owners, House Fauconnet.",
+    "heritage": {
+      "saints": [
+        {
+          "name": "Volkmar Tethryn",
+          "id": "volkmar-tethryn",
+          "title": "Saint of Responsible Indulgence and Embodied Pleasure"
+        }
+      ]
+    }
   },
   "Timberholde": {
     "population": 10227,
     "populationLabel": "10,227",
     "authority": "Kingdom of Miraude · House Theryndal",
-    "bio": "The three avenues meeting at Trevoie carry caravans into Timberholde from Az'Helo, the Aldfort Ridge and the east. Its artisans are renowned for the fine timberwork and arcane craftsmanship produced in the Ateliers. The old Esmoran estate occupies a portion of the city, and beyond the workshops and houses, Theryndal Tower can be seen rising from the Okapi Forest."
+    "bio": "The three avenues meeting at Trevoie carry caravans into Timberholde from Az'Helo, the Aldfort Ridge and the east. Its artisans are renowned for the fine timberwork and arcane craftsmanship produced in the Ateliers. The old Esmoran estate occupies a portion of the city, and beyond the workshops and houses, Theryndal Tower can be seen rising from the Okapi Forest.",
+    "heritage": {
+      "saints": [
+        {
+          "name": "Gervais Lenoir",
+          "id": "gervais-lenoir",
+          "title": "Saint of Sacred Mysteries and Private Devotion"
+        }
+      ]
+    }
   },
   "Veillet": {
     "population": 452,
     "populationLabel": "452",
     "authority": "Kingdom of Miraude · Crown administration",
-    "bio": "The families of Veillet have been welcoming travelers along the King's Road since the village was founded by retired road guards centuries ago. A handful of homes and stables surround the modest inn. For those who have spent the day on the road, a warm meal and the chance to have a tired horse looked after are reason enough to stop."
+    "bio": "The families of Veillet have been welcoming travelers along the King's Road since the village was founded by retired road guards centuries ago. A handful of homes and stables surround the modest inn. For those who have spent the day on the road, a warm meal and the chance to have a tired horse looked after are reason enough to stop.",
+    "heritage": {
+      "saints": [
+        {
+          "name": "Nona Belestra",
+          "id": "nona-belestra",
+          "title": "Saint of Pregnancy and Fertility"
+        }
+      ]
+    }
   },
   "Ashmere": {
     "population": 20981,
     "populationLabel": "20,981",
     "authority": "Great Republic of Kedigoria",
-    "bio": "The city of Ashmere occupies an interconnected series of great halls and excavated chambers within the mountain. The lake at its foot provides water and opens into a neighborhood of shoreline homes and outdoor markets, a rare opportunity for residents to spend time outdoors without the worst of Gustiban's heat and dust. The Bastol Machinists maintain the lifts, machinery and other infrastructure that keep the city running."
+    "bio": "The city of Ashmere occupies an interconnected series of great halls and excavated chambers within the mountain. The lake at its foot provides water and opens into a neighborhood of shoreline homes and outdoor markets, a rare opportunity for residents to spend time outdoors without the worst of Gustiban's heat and dust. The Bastol Machinists maintain the lifts, machinery and other infrastructure that keep the city running.",
+    "heritage": {
+      "saints": [
+        {
+          "name": "Akua Virel",
+          "id": "akua-virel",
+          "title": "Saint of Necromancy"
+        }
+      ]
+    }
   },
   "Bastol": {
     "population": 100000,
     "populationLabel": "100,000",
     "authority": "Great Republic of Kedigoria · Capital",
-    "bio": "Bastol rises from the canyons and rocky shelves of Gustiban, where factories, foundries and elevated walkways crowd together between the cliffs. Even late at night, the forges illuminate the city as another shift begins its work. It is the seat of the Kedigorian Republic and the home of many of the engineers who developed the Aethercraft devices and airships now seen throughout Aecreon."
+    "bio": "Bastol rises from the canyons and rocky shelves of Gustiban, where factories, foundries and elevated walkways crowd together between the cliffs. Even late at night, the forges illuminate the city as another shift begins its work. It is the seat of the Kedigorian Republic and the home of many of the engineers who developed the Aethercraft devices and airships now seen throughout Aecreon.",
+    "heritage": {
+      "saints": [
+        {
+          "name": "Ysabella Thorne",
+          "id": "ysabella-thorne",
+          "title": "Saint of Creative Insight and Responsible Innovation"
+        },
+        {
+          "name": "Onngur Breakchain",
+          "id": "onngur-breakchain",
+          "title": "Saint of Rebellion"
+        },
+        {
+          "name": "Sabine Virelle",
+          "id": "sabine-virelle",
+          "title": "Saint of Deception and Secrets"
+        },
+        {
+          "name": "Tazrek Ledger-Bearer",
+          "id": "tazrek-ledger-bearer",
+          "title": "Saint of Historical Record"
+        }
+      ]
+    }
   },
   "Calder": {
     "population": 8345,
     "populationLabel": "8,345",
     "authority": "Great Republic of Kedigoria",
-    "bio": "Along Bench Street, licensed engineers sell devices and cartridges made using equipment at the nearby Calder Works. These workshops have earned a reputation for precision and reliable craftsmanship, drawing Gnomes and Humans from other parts of the Republic. A merchant looking for everyday Aethercraft implements will find some of Kedigoria's most established manufacturers here."
+    "bio": "Along Bench Street, licensed engineers sell devices and cartridges made using equipment at the nearby Calder Works. These workshops have earned a reputation for precision and reliable craftsmanship, drawing Gnomes and Humans from other parts of the Republic. A merchant looking for everyday Aethercraft implements will find some of Kedigoria's most established manufacturers here.",
+    "heritage": {
+      "saints": [
+        {
+          "name": "Orlena Blackforge",
+          "id": "orlena-blackforge",
+          "title": "Saint of Industrial Ascent"
+        }
+      ]
+    }
   },
   "Cistern": {
     "population": 5603,
@@ -117,7 +277,23 @@
     "population": 7975,
     "populationLabel": "7,975",
     "authority": "Great Republic of Kedigoria",
-    "bio": "Iron and copper have been drawn from the mines of Duncaster since before Kedigoria was founded. The city's exposed stone houses and mining yards are home to a large community of Goliath and Human miners and craftsmen. Their annual mining competition attracts participants hoping to prove their skill, and the older traditions of the town remain a point of pride."
+    "bio": "Iron and copper have been drawn from the mines of Duncaster since before Kedigoria was founded. The city's exposed stone houses and mining yards are home to a large community of Goliath and Human miners and craftsmen. Their annual mining competition attracts participants hoping to prove their skill, and the older traditions of the town remain a point of pride.",
+    "heritage": {
+      "shrines": [
+        {
+          "name": "Sanctuary of Repose",
+          "description": "Open worship center",
+          "patrons": []
+        }
+      ],
+      "saints": [
+        {
+          "name": "Caedryn Vale",
+          "id": "caedryn-vale",
+          "title": "Saint of Arcane Ethics and Restraint"
+        }
+      ]
+    }
   },
   "Furnace": {
     "population": 3236,
@@ -135,7 +311,16 @@
     "population": null,
     "populationLabel": "Unknown (formerly 182)",
     "authority": "Great Republic of Kedigoria · House Tortshwar",
-    "bio": "House Tortshwar, one of the Four Pillars of the Grand Duchy, traces its roots to this hamlet overlooking a small bay on Gustiban's western coast. Once home to little more than a hundred and eighty people, Kald was devastated by an attack within the past year. Some of its residents remain, but the current population remains unknown."
+    "bio": "House Tortshwar, one of the Four Pillars of the Grand Duchy, traces its roots to this hamlet overlooking a small bay on Gustiban's western coast. Once home to little more than a hundred and eighty people, Kald was devastated by an attack within the past year. Some of its residents remain, but the current population remains unknown.",
+    "heritage": {
+      "saints": [
+        {
+          "name": "Clive Tortshwar",
+          "id": "clive-tortshwar",
+          "title": "Saint of Protection"
+        }
+      ]
+    }
   },
   "Lahum": {
     "population": 9672,
@@ -165,7 +350,28 @@
     "population": 5419,
     "populationLabel": "5,419",
     "authority": "Great Republic of Kedigoria",
-    "bio": "Nestled in an inlet beneath the cliffs of the Inora Gulf, St. Norum offers shelter and repairs to vessels making their way along Gustiban's coast. The harbor is overlooked by houses climbing the slopes, many belonging to Human and Water Genasi sailors. The town is named for the saint Norum, whose work charting the region's dangerous waters is honored by cartographers and coastal navigators."
+    "bio": "Nestled in an inlet beneath the cliffs of the Inora Gulf, St. Norum offers shelter and repairs to vessels making their way along Gustiban's coast. The harbor is overlooked by houses climbing the slopes, many belonging to Human and Water Genasi sailors. The town is named for the saint Norum, whose work charting the region's dangerous waters is honored by cartographers and coastal navigators.",
+    "heritage": {
+      "shrines": [
+        {
+          "name": "Shrine of Saint Norum",
+          "description": "Cliffside shrine and navigational records",
+          "patrons": [
+            {
+              "name": "Norum",
+              "id": "norum"
+            }
+          ]
+        }
+      ],
+      "saints": [
+        {
+          "name": "Norum",
+          "id": "norum",
+          "title": "Saint of Cartography and Coastal Survey"
+        }
+      ]
+    }
   },
   "The Narrows": {
     "population": 1381,
@@ -177,13 +383,87 @@
     "population": 70000,
     "populationLabel": "70,000",
     "authority": "Federation of Gelari · Capital",
-    "bio": "The roads of Hei'Gelar wind between enormous living trees, their roots supporting homes, workshops and the walkways above the jungle floor. From Riverbend Quays, cargo is carried into the city and on to the vast markets of the Verdant Exchange. At the heart of the city stands Aelthar, grown from the Heartroot that survived the destruction of Hei'Gelar during the Beastman War. Scholars come to study at the Reverie Athenaeum, and every seven years visitors from all over Aecreon fill the streets for the Bloom Convergence."
+    "bio": "The roads of Hei'Gelar wind between enormous living trees, their roots supporting homes, workshops and the walkways above the jungle floor. From Riverbend Quays, cargo is carried into the city and on to the vast markets of the Verdant Exchange. At the heart of the city stands Aelthar, grown from the Heartroot that survived the destruction of Hei'Gelar during the Beastman War. Scholars come to study at the Reverie Athenaeum, and every seven years visitors from all over Aecreon fill the streets for the Bloom Convergence.",
+    "heritage": {
+      "shrines": [
+        {
+          "name": "The Shrine Walk",
+          "description": "Fourteen divine traditions",
+          "patrons": [],
+          "all": true
+        },
+        {
+          "name": "Oath Alcove",
+          "description": "Highmarket",
+          "patrons": [
+            {
+              "name": "Waukeen",
+              "id": "waukeen"
+            },
+            {
+              "name": "Suzanne Valcourt",
+              "id": "suzanne-valcourt"
+            },
+            {
+              "name": "Valralei Thandoriel",
+              "id": "valralei-thandoriel"
+            }
+          ]
+        }
+      ],
+      "saints": [
+        {
+          "name": "Ithunn Seraviel",
+          "id": "ithunn-seraviel",
+          "title": "Saint of Aetheric Calibration and Stability"
+        },
+        {
+          "name": "Zikomo Ashara",
+          "id": "zikomo-ashara",
+          "title": "Saint of Renewal and Rebirth"
+        },
+        {
+          "name": "Jessenia Morcant",
+          "id": "jessenia-morcant",
+          "title": "Saint of Happiness and Acceptance"
+        },
+        {
+          "name": "Rocan Ithilmar",
+          "id": "rocan-ithilmar",
+          "title": "Saint of Arcane Discipline and Tradition"
+        },
+        {
+          "name": "Shara Elenwe",
+          "id": "shara-elenwe",
+          "title": "Saint of Art and Cultural Expression"
+        },
+        {
+          "name": "Valmic Tenderscript",
+          "id": "valmic-tenderscript",
+          "title": "Saint of Scholarly Order and Arcane Librarianship"
+        },
+        {
+          "name": "Senra Coilwright",
+          "id": "senra-coilwright",
+          "title": "Saint of Harmonic Infrastructure and Ecological Integration"
+        }
+      ]
+    }
   },
   "Iralu": {
     "population": 623,
     "populationLabel": "623",
     "authority": "Federation of Gelari",
-    "bio": "Homes in Iralu sit on raised platforms beside the lower Jade River, connected by footpaths and boardwalks. From small boats, villagers carry bundles of freshly cut reeds into the communal shelter. The Wood Elven and Water Genasi families here weave them into screens, thatch and cordage to be used in neighboring settlements."
+    "bio": "Homes in Iralu sit on raised platforms beside the lower Jade River, connected by footpaths and boardwalks. From small boats, villagers carry bundles of freshly cut reeds into the communal shelter. The Wood Elven and Water Genasi families here weave them into screens, thatch and cordage to be used in neighboring settlements.",
+    "heritage": {
+      "saints": [
+        {
+          "name": "Archibald Crane",
+          "id": "archibald-crane",
+          "title": "Saint of Literacy and Accessible Record"
+        }
+      ]
+    }
   },
   "Kairu": {
     "population": 405,
@@ -195,25 +475,122 @@
     "population": 684,
     "populationLabel": "684",
     "authority": "Federation of Gelari",
-    "bio": "In a clearing in the eastern Jade Jungle stands an open-air shrine dedicated to Sehanine Moonbow. It is one of the few places beneath the dense jungle canopy where worshippers can see Lomas clearly overhead. The little village that grew around it is home to gardeners and herbalists, whose remedies are available to the pilgrims who make the journey here."
+    "bio": "In a clearing in the eastern Jade Jungle stands an open-air shrine dedicated to Sehanine Moonbow. It is one of the few places beneath the dense jungle canopy where worshippers can see Lomas clearly overhead. The little village that grew around it is home to gardeners and herbalists, whose remedies are available to the pilgrims who make the journey here.",
+    "heritage": {
+      "shrines": [
+        {
+          "name": "Shrine of Sehanine",
+          "description": "Open-air shrine beneath Lomas",
+          "patrons": [
+            {
+              "name": "Sehanine Moonbow",
+              "id": "sehanine-moonbow"
+            }
+          ]
+        }
+      ],
+      "saints": [
+        {
+          "name": "Narevi Senn",
+          "id": "narevi-senn",
+          "title": "Saint of Reverie and Dreaming"
+        }
+      ]
+    }
   },
   "Nollhaven": {
     "population": 3692,
     "populationLabel": "3,692",
     "authority": "Federation of Gelari",
-    "bio": "Travelers bound for Hei'Gelar often make a stop in Nollhaven to prepare for the jungle ahead. Along Loomwalk, craftspeople treat canvas and leather to withstand the rain, while caravan crews gather supplies and make arrangements for the rest of their journey. The town grew out of a Gnomish road-building camp, and its people have been assisting those passing through the jungle for centuries."
+    "bio": "Travelers bound for Hei'Gelar often make a stop in Nollhaven to prepare for the jungle ahead. Along Loomwalk, craftspeople treat canvas and leather to withstand the rain, while caravan crews gather supplies and make arrangements for the rest of their journey. The town grew out of a Gnomish road-building camp, and its people have been assisting those passing through the jungle for centuries.",
+    "heritage": {
+      "shrines": [
+        {
+          "name": "Shrine of Gond",
+          "description": "Old Road",
+          "patrons": [
+            {
+              "name": "Gond",
+              "id": "gond"
+            }
+          ]
+        }
+      ]
+    }
   },
   "Orunai": {
     "population": 4715,
     "populationLabel": "4,715",
     "authority": "Federation of Gelari",
-    "bio": "Orunai began as a place of refuge around the sacred First Spring. More than a thousand years later, the Wood Elven and Gnomish descendants of its founders live among gardens of medicinal herbs and cultivated fungi. Many of the alchemical ingredients sold elsewhere in Gelari pass through Orunai's market, and the old spring continues to draw visitors of its own."
+    "bio": "Orunai began as a place of refuge around the sacred First Spring. More than a thousand years later, the Wood Elven and Gnomish descendants of its founders live among gardens of medicinal herbs and cultivated fungi. Many of the alchemical ingredients sold elsewhere in Gelari pass through Orunai's market, and the old spring continues to draw visitors of its own.",
+    "heritage": {
+      "shrines": [
+        {
+          "name": "The First Spring",
+          "description": "Sanctuary of Eldath",
+          "patrons": [
+            {
+              "name": "Eldath",
+              "id": "eldath"
+            }
+          ]
+        },
+        {
+          "name": "Larethian Temple",
+          "description": "Temple of Corellon",
+          "patrons": [
+            {
+              "name": "Corellon Larethian",
+              "id": "corellon-larethian"
+            }
+          ]
+        },
+        {
+          "name": "Earthmother's Garden",
+          "description": "Shrine of Chauntea",
+          "patrons": [
+            {
+              "name": "Chauntea",
+              "id": "chauntea"
+            }
+          ]
+        }
+      ],
+      "saints": [
+        {
+          "name": "Gille Andras",
+          "id": "gille-andras",
+          "title": "Saint of Wildlife"
+        }
+      ]
+    }
   },
   "Sairavel": {
     "population": 9615,
     "populationLabel": "9,615",
     "authority": "Federation of Gelari",
-    "bio": "Cargo wagons arriving in Sairavel meet the boats of the Jade River at a natural narrowing in the waterway. The eastern bank is home to the old shipbuilding neighborhoods, while much of the newer city lies on the west. Ferries cross between them throughout the day, and cargo arriving from Saruta continues its journey downriver toward Hei'Gelar."
+    "bio": "Cargo wagons arriving in Sairavel meet the boats of the Jade River at a natural narrowing in the waterway. The eastern bank is home to the old shipbuilding neighborhoods, while much of the newer city lies on the west. Ferries cross between them throughout the day, and cargo arriving from Saruta continues its journey downriver toward Hei'Gelar.",
+    "heritage": {
+      "shrines": [
+        {
+          "name": "Elaruun Sanctuary",
+          "description": "Place of worship",
+          "patrons": []
+        }
+      ],
+      "saints": [
+        {
+          "name": "Contesilo Varran",
+          "id": "contesilo-varran",
+          "title": "Saint of Vitality and Athletic Excellence"
+        },
+        {
+          "name": "Shara Elenwe",
+          "id": "shara-elenwe",
+          "title": "Saint of Art and Cultural Expression"
+        }
+      ]
+    }
   },
   "Shisuen": {
     "population": 746,
@@ -231,7 +608,32 @@
     "population": 2955,
     "populationLabel": "2,955",
     "authority": "Federation of Gelari",
-    "bio": "The fields and homes of Wickerbend are spread among cultivated terraces on a bend of the Jade River. Halfling growers and river traders founded the town, introducing the tradition of growing the river beans for which it is still known. The old landing receives boats throughout the day, many departing laden with produce and woven baskets."
+    "bio": "The fields and homes of Wickerbend are spread among cultivated terraces on a bend of the Jade River. Halfling growers and river traders founded the town, introducing the tradition of growing the river beans for which it is still known. The old landing receives boats throughout the day, many departing laden with produce and woven baskets.",
+    "heritage": {
+      "shrines": [
+        {
+          "name": "Shrine of Yondalla",
+          "description": "High Lane",
+          "patrons": [
+            {
+              "name": "Yondalla"
+            }
+          ]
+        }
+      ],
+      "saints": [
+        {
+          "name": "Archibald Crane",
+          "id": "archibald-crane",
+          "title": "Saint of Literacy and Accessible Record"
+        },
+        {
+          "name": "Contesilo Varran",
+          "id": "contesilo-varran",
+          "title": "Saint of Vitality and Athletic Excellence"
+        }
+      ]
+    }
   },
   "Auchendale": {
     "population": 11983,
@@ -249,7 +651,21 @@
     "population": 75000,
     "populationLabel": "75,000",
     "authority": "Republic of Bridgecoast · Capital",
-    "bio": "From the cliffs of the Greycliff Plateau, Bridgecoast overlooks the Havakai Ocean. The surrounding farmland was fought over by Miraude and Kedigoria until the city declared its independence in 1112 CCR. Today, productive land, commerce and scholarship are each recognized as ways to earn political standing within the republic. Its renowned academies attract scholars from far beyond Greycliff, and its markets are supplied by some of the most fertile lands in Aecreon."
+    "bio": "From the cliffs of the Greycliff Plateau, Bridgecoast overlooks the Havakai Ocean. The surrounding farmland was fought over by Miraude and Kedigoria until the city declared its independence in 1112 CCR. Today, productive land, commerce and scholarship are each recognized as ways to earn political standing within the republic. Its renowned academies attract scholars from far beyond Greycliff, and its markets are supplied by some of the most fertile lands in Aecreon.",
+    "heritage": {
+      "saints": [
+        {
+          "name": "Ásbjórn Valemyr",
+          "id": "asbjorn-valemyr",
+          "title": "Saint of Magical Theory and Arcane Mastery"
+        },
+        {
+          "name": "Cenn Fáelad",
+          "id": "cenn-faelad",
+          "title": "Saint of Destructive Correction"
+        }
+      ]
+    }
   },
   "Far Water": {
     "population": 1628,
@@ -285,19 +701,51 @@
     "population": 1091,
     "populationLabel": "1,091",
     "authority": "Sarutan Lakewardens · Shared clan council",
-    "bio": "Above the steep cliffs of Lake Danara lies Lyarra's Refuge, an ancient sanctuary cared for by Water Genasi and Tortle Lakewardens. Paths lead from the homes on high ground down toward the boatyards and moorings. When the Zaratans wake, the clans of Saruta gather here; the changing waters expose much of the shoreline and make room for visitors who have come from across the plains."
+    "bio": "Above the steep cliffs of Lake Danara lies Lyarra's Refuge, an ancient sanctuary cared for by Water Genasi and Tortle Lakewardens. Paths lead from the homes on high ground down toward the boatyards and moorings. When the Zaratans wake, the clans of Saruta gather here; the changing waters expose much of the shoreline and make room for visitors who have come from across the plains.",
+    "heritage": {
+      "shrines": [
+        {
+          "name": "The Sanctuary",
+          "description": "Open-air sanctuary of Lyarra",
+          "patrons": [
+            {
+              "name": "Lyarra",
+              "id": "lyarra"
+            }
+          ]
+        }
+      ]
+    }
   },
   "Mhaura": {
     "population": 18000,
     "populationLabel": "18,000",
     "authority": "Independent Sarutan city · Harbor council",
-    "bio": "The harbor of Mhaura lies beneath a town built into the coastal cliffs, its streets connected by stairs and long, winding roads. The old shipbuilding and fishing families established the city alongside several Sarutan clans, whose descendants continue their trade today. Halflings, Genasi and Sea Elves form much of the population. Ships from Selbina cross the strait to the ferry basin, and inland roads carry traders toward the plains and Hei'Gelar."
+    "bio": "The harbor of Mhaura lies beneath a town built into the coastal cliffs, its streets connected by stairs and long, winding roads. The old shipbuilding and fishing families established the city alongside several Sarutan clans, whose descendants continue their trade today. Halflings, Genasi and Sea Elves form much of the population. Ships from Selbina cross the strait to the ferry basin, and inland roads carry traders toward the plains and Hei'Gelar.",
+    "heritage": {
+      "saints": [
+        {
+          "name": "Melisant of the Quiet Shore",
+          "id": "melisant-of-the-quiet-shore",
+          "title": "Saint of Tranquility"
+        }
+      ]
+    }
   },
   "Oathshade": {
     "population": 981,
     "populationLabel": "981",
     "authority": "Sarutan Grove Guardians · Village headperson",
-    "bio": "The village of Oathshade owes its name to the pledge made by the Half-Orc and Wood Elven families who settled around its sacred grove. They have left room for gatherings among the old trees, with their homes built beyond the grove. It sits near Saruta Crossing, where travelers pass between the grasslands and the woodland."
+    "bio": "The village of Oathshade owes its name to the pledge made by the Half-Orc and Wood Elven families who settled around its sacred grove. They have left room for gatherings among the old trees, with their homes built beyond the grove. It sits near Saruta Crossing, where travelers pass between the grasslands and the woodland.",
+    "heritage": {
+      "saints": [
+        {
+          "name": "Sylvara Nythael",
+          "id": "sylvara-nythael",
+          "title": "Saint of Sacred Groves and Living Harmony"
+        }
+      ]
+    }
   },
   "Reefsong": {
     "population": 699,
@@ -315,13 +763,36 @@
     "population": 1200,
     "populationLabel": "1,200",
     "authority": "Sahtu clan · Household assembly",
-    "bio": "The Leonin and Gnomes of Sahtu have traded medicine and animal products with travelers across Saruta for centuries. The sheds along Tanners' Lane are busy with leatherworkers, hideworkers and horn carvers, while healers and merchants sell their wares in the nearby market. The people have retained the name of their old clan, even as the settlement itself became a welcome stop for merchants heading toward Lormarsh."
+    "bio": "The Leonin and Gnomes of Sahtu have traded medicine and animal products with travelers across Saruta for centuries. The sheds along Tanners' Lane are busy with leatherworkers, hideworkers and horn carvers, while healers and merchants sell their wares in the nearby market. The people have retained the name of their old clan, even as the settlement itself became a welcome stop for merchants heading toward Lormarsh.",
+    "heritage": {
+      "saints": [
+        {
+          "name": "Tovin Rootshadow",
+          "id": "tovin-rootshadow",
+          "title": "Saint of Enclave Preservation and Adaptive Survival"
+        }
+      ]
+    }
   },
   "Windrest": {
     "population": 700,
     "populationLabel": "700",
     "authority": "Sarutan Storm Walkers · Household council",
-    "bio": "A shrine to Akadi has offered shelter to travelers crossing Saruta since before the Common Continental Record. Around it, the Air Genasi Storm Walkers of Windrest have built low houses with wide shaded verandas. Caravan crews can still stop to rest beneath them before continuing along Westwind Road."
+    "bio": "A shrine to Akadi has offered shelter to travelers crossing Saruta since before the Common Continental Record. Around it, the Air Genasi Storm Walkers of Windrest have built low houses with wide shaded verandas. Caravan crews can still stop to rest beneath them before continuing along Westwind Road.",
+    "heritage": {
+      "shrines": [
+        {
+          "name": "Shrine of Akadi",
+          "description": "Ancient clan shrine",
+          "patrons": [
+            {
+              "name": "Akadi",
+              "id": "akadi"
+            }
+          ]
+        }
+      ]
+    }
   },
   "Black Reach": {
     "population": 2850,
@@ -333,7 +804,16 @@
     "population": 30000,
     "populationLabel": "30,000",
     "authority": "Independent city · Governing guilds",
-    "bio": "A great many of those who arrive in Jandell have traveled there in search of a new beginning. Known as the City of Peace, it has long offered sanctuary to people from beyond its borders while insisting that those who enter abide by its own laws. Each of the governing guilds oversees part of the city. Fishermen, river crews and merchants from the Umakai Ocean all make their way into the harbor at Amnesty Bay."
+    "bio": "A great many of those who arrive in Jandell have traveled there in search of a new beginning. Known as the City of Peace, it has long offered sanctuary to people from beyond its borders while insisting that those who enter abide by its own laws. Each of the governing guilds oversees part of the city. Fishermen, river crews and merchants from the Umakai Ocean all make their way into the harbor at Amnesty Bay.",
+    "heritage": {
+      "saints": [
+        {
+          "name": "Lorenzo Vale",
+          "id": "lorenzo-vale",
+          "title": "Saint of Gambling"
+        }
+      ]
+    }
   },
   "Palewater": {
     "population": 2817,
@@ -369,13 +849,41 @@
     "population": 35000,
     "populationLabel": "35,000",
     "authority": "Independent dwarven stronghold",
-    "bio": "Deep within the Aldfort Ridge stand the halls of Bhol Darum, a dwarven stronghold that withstood both Miraudian expansion and the Beastman War. Its geothermal forges have given the clans an advantage in metalworking for centuries. Dwarven arms, armor and the works of crystal binders are coveted throughout Aecreon, and cargo airships now land outside the mountain to carry those goods to distant markets."
+    "bio": "Deep within the Aldfort Ridge stand the halls of Bhol Darum, a dwarven stronghold that withstood both Miraudian expansion and the Beastman War. Its geothermal forges have given the clans an advantage in metalworking for centuries. Dwarven arms, armor and the works of crystal binders are coveted throughout Aecreon, and cargo airships now land outside the mountain to carry those goods to distant markets.",
+    "heritage": {
+      "saints": [
+        {
+          "name": "Gromvar Ironvein",
+          "id": "gromvar-ironvein",
+          "title": "Saint of Master Smithing and Metallurgical Perfection"
+        },
+        {
+          "name": "Karra Stonebound",
+          "id": "karra-stonebound",
+          "title": "Saint of Oath Law and Clan Arbitration"
+        },
+        {
+          "name": "Branik Goldward",
+          "id": "branik-goldward",
+          "title": "Saint of Sovereign Craft and Political Stewardship"
+        }
+      ]
+    }
   },
   "Ghar Vedd": {
     "population": 1751,
     "populationLabel": "1,751",
     "authority": "Dwarven hold · Elected holdmaster",
-    "bio": "In the lower western mountains, the miners of Ghar Vedd extract mineral pigments from the rock above their coastal landing. Covered stairways run between the hold and the water, where merchants load the materials bound for foreign ports. Painters, dyers and craftsmen throughout Aecreon make use of pigments produced by the dwarven families here."
+    "bio": "In the lower western mountains, the miners of Ghar Vedd extract mineral pigments from the rock above their coastal landing. Covered stairways run between the hold and the water, where merchants load the materials bound for foreign ports. Painters, dyers and craftsmen throughout Aecreon make use of pigments produced by the dwarven families here.",
+    "heritage": {
+      "saints": [
+        {
+          "name": "Gromvar Ironvein",
+          "id": "gromvar-ironvein",
+          "title": "Saint of Master Smithing and Metallurgical Perfection"
+        }
+      ]
+    }
   },
   "Khar Dovan": {
     "population": 2760,
@@ -387,7 +895,16 @@
     "population": 176,
     "populationLabel": "176",
     "authority": "Dwarven hamlet · Household elders",
-    "bio": "The natural hot springs of Thul Vann offer the little community a warmth that is difficult to find elsewhere so far north. Its Dwarves fish nearby Lake Skare and open their homes to travelers of the Golden Way who find themselves in need of shelter. Being able to rest in steaming water while snow falls around it is one of the quieter pleasures of the northern mountains."
+    "bio": "The natural hot springs of Thul Vann offer the little community a warmth that is difficult to find elsewhere so far north. Its Dwarves fish nearby Lake Skare and open their homes to travelers of the Golden Way who find themselves in need of shelter. Being able to rest in steaming water while snow falls around it is one of the quieter pleasures of the northern mountains.",
+    "heritage": {
+      "saints": [
+        {
+          "name": "Thrainis Frostmantle",
+          "id": "thrainis-frostmantle",
+          "title": "Saint of Endurance and Environmental Survival"
+        }
+      ]
+    }
   },
   "Whitefire": {
     "population": 1428,
@@ -399,6 +916,70 @@
     "population": 30000,
     "populationLabel": "30,000",
     "authority": "Grand Duchy of Aecreon · Continental capital",
-    "bio": "The pale stone towers of Luminaris rise directly from the central span of Heaven's Bridge. Much of the city has been built upward, its layers of streets occupied by people from all over Aecreon. On a busy day, sixty to ninety thousand people may be present, though only around thirty thousand call it home. The Grand Duchy governs from here, and the airships above the city and commerce passing across the bridge are a daily reminder of the union born from the Treaty of Altana."
+    "bio": "The pale stone towers of Luminaris rise directly from the central span of Heaven's Bridge. Much of the city has been built upward, its layers of streets occupied by people from all over Aecreon. On a busy day, sixty to ninety thousand people may be present, though only around thirty thousand call it home. The Grand Duchy governs from here, and the airships above the city and commerce passing across the bridge are a daily reminder of the union born from the Treaty of Altana.",
+    "heritage": {
+      "saints": [
+        {
+          "name": "Almaric Vellor",
+          "id": "almaric-vellor",
+          "title": "Saint of Institutional Education and Scholarly Discipline"
+        },
+        {
+          "name": "Suzanne Valcourt",
+          "id": "suzanne-valcourt",
+          "title": "Saint of Ethical Commerce and Trade Networks"
+        },
+        {
+          "name": "Cecilia Virel",
+          "id": "cecilia-virel",
+          "title": "Saint of Peaceful Passing and Gentle Transition"
+        },
+        {
+          "name": "Dravien Halcor",
+          "id": "dravien-halcor",
+          "title": "Saint of Structured Medicine and Clinical Practice"
+        },
+        {
+          "name": "Valentina Ardelion",
+          "id": "valentina-ardelion",
+          "title": "Saint of Love and Passion"
+        },
+        {
+          "name": "Chandraki Venshara",
+          "id": "chandraki-venshara",
+          "title": "Saint of Seasons"
+        },
+        {
+          "name": "Kumari Venshal",
+          "id": "kumari-venshal",
+          "title": "Saint of Storm Patterning"
+        },
+        {
+          "name": "Eamonn Blackcloak",
+          "id": "eamonn-blackcloak",
+          "title": "Saint of Thievery and Organized Crime"
+        },
+        {
+          "name": "Galcotto Verrin",
+          "id": "galcotto-verrin",
+          "title": "Saint of Military Law"
+        },
+        {
+          "name": "Kaelor Vexanth",
+          "id": "kaelor-vexanth",
+          "title": "Saint of Diplomatic Accord"
+        },
+        {
+          "name": "Branik Goldward",
+          "id": "branik-goldward",
+          "title": "Saint of Sovereign Craft and Political Stewardship"
+        },
+        {
+          "name": "Meridel Finchgear",
+          "id": "meridel-finchgear",
+          "title": "Saint of Diplomatic Mediation and Administrative Precision"
+        }
+      ]
+    }
   }
 }
