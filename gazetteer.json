@@ -148,7 +148,7 @@
     "population": 3228,
     "populationLabel": "3,228",
     "authority": "Kingdom of Miraude · Crown administration",
-    "bio": "Workmen cut and shape stone in the yards of Lussan, while merchants buy and sell minerals and durable goods at the crossroads market. Its Human, Dwarven and High Elven craftsmen do plenty of business with caravans passing between Caershire and the King's Road. The town is an important market for materials brought in from elsewhere, with workshops and freight yards nearby."
+    "bio": "At the crossroads of Lussan, merchants buy and sell stone, minerals and durable goods brought in by caravan. The town's Human, Dwarven and High Elven craftsmen cut and shape the stone in workshops beside the freight yards. Caravans traveling between Caershire and the King's Road often stop here."
   },
   "Orilon": {
     "population": 2210,
@@ -160,13 +160,13 @@
     "population": 2127,
     "populationLabel": "2,127",
     "authority": "Kingdom of Miraude · House Grenevaux",
-    "bio": "Heading south from Az'Helo toward the desert, many caravans make a stop at Relais to refill their water barrels and attend to their horses. The town grew up around its communal cistern and large stable yards. Near its southern outskirts lies the Grenevaux Estate, with open fields and paddocks devoted to horses and their training."
+    "bio": "Heading south from Az'Helo along the Salt Road, many caravans make a stop at Relais to refill their water barrels and attend to their horses. The town grew up around its communal cistern and large stable yards. Near its southern outskirts lies the Grenevaux Estate, with open fields and paddocks devoted to horses and their training."
   },
   "Roselake": {
     "population": 3180,
     "populationLabel": "3,180",
     "authority": "Kingdom of Miraude · House Sercroix",
-    "bio": "The outer bailey of Roselake Castle has become a busy lakeside market, surrounded by the old walls that once protected the town. Fishermen and boat crews work along Lake Street, while the castle's inner grounds remain under the authority of House Sercroix. Eagle-eyed travelers may still recognize the architecture of its former owners, House Fauconnet.",
+    "bio": "The outer bailey of Roselake Castle has become a busy lakeside market, surrounded by the old walls that once protected the town. Fishermen and boat crews work along Lake Street, while the castle's inner grounds remain under the authority of House Sercroix. Much of the old castle still bears the architectural flourishes of its former owners, House Fauconnet.",
     "heritage": {
       "saints": [
         {
@@ -211,7 +211,7 @@
     "population": 20981,
     "populationLabel": "20,981",
     "authority": "Great Republic of Kedigoria",
-    "bio": "The city of Ashmere occupies an interconnected series of great halls and excavated chambers within the mountain. The lake at its foot provides water and opens into a neighborhood of shoreline homes and outdoor markets, a rare opportunity for residents to spend time outdoors without the worst of Gustiban's heat and dust. The Bastol Machinists maintain the lifts, machinery and other infrastructure that keep the city running.",
+    "bio": "The city of Ashmere occupies an interconnected series of great halls and excavated chambers within the mountain. At the mountain's foot, houses and outdoor markets overlook the lake that supplies the city with water. Here, residents can spend time outdoors without the worst of Gustiban's heat and dust. The Bastol Machinists maintain the lifts, machinery and other infrastructure that keep the city running.",
     "heritage": {
       "saints": [
         {
@@ -311,7 +311,7 @@
     "population": null,
     "populationLabel": "Unknown (formerly 182)",
     "authority": "Great Republic of Kedigoria · House Tortshwar",
-    "bio": "House Tortshwar, one of the Four Pillars of the Grand Duchy, traces its roots to this hamlet overlooking a small bay on Gustiban's western coast. Once home to little more than a hundred and eighty people, Kald was devastated by an attack within the past year. Some of its residents remain, but the current population remains unknown.",
+    "bio": "House Tortshwar, one of the Four Pillars of the Grand Duchy, has long held its principal estate in this hamlet overlooking a bay on Gustiban's western coast. Kald was home to little more than a hundred and eighty people before an attack devastated it within the past year. Some of its families remain.",
     "heritage": {
       "saints": [
         {
@@ -751,7 +751,7 @@
     "population": 699,
     "populationLabel": "699",
     "authority": "Sarutan Seafarers · Clan representatives",
-    "bio": "As the tide turns, the reef off the shore of Reefsong produces tones that the local Sea Elves can hear for miles underwater. The village's Sea Elves and Tortles have used its song to recognize the changing tide for generations. Boat crews visiting the Seafarers here can find provisions or have repairs made before continuing along Saruta's eastern coast."
+    "bio": "At Reefsong, the turning tides send music through the reef. The local Sea Elves can hear it for miles beneath the water, and both they and their Tortle neighbors have learned to recognize the changing tide by its song. Boat crews visiting the Seafarers here can find provisions or have repairs made before continuing along Saruta's eastern coast."
   },
   "Rhoma": {
     "population": 4127,
@@ -798,7 +798,7 @@
     "population": 2850,
     "populationLabel": "2,850",
     "authority": "Independent Lormarsh town · Local council",
-    "bio": "The waters of Lake Tannin are darkened by dissolved tannins and other materials carried through Lormarsh. At Black Reach, leatherworkers and dyers work near the landing where freight boats arrive from the Crooked River. Cargo is transferred to carts here for the remainder of its journey along Amnesty Road toward Jandell."
+    "bio": "At Black Reach, freight boats arriving from the Crooked River pull up beside the dark waters of Lake Tannin. Leatherworkers and dyers work near the landing. Cargo is transferred to carts here for the remainder of its journey along Amnesty Road toward Jandell."
   },
   "Jandell": {
     "population": 30000,
@@ -843,7 +843,7 @@
     "population": 448,
     "populationLabel": "448",
     "authority": "Independent Lormarsh village · Household cooperative",
-    "bio": "During the Beastman War, the founding families of Second Shore lost their old coastal homes. Their descendants settled along the northern shore of Lormarsh, where the Half-Elven community now makes a living repairing and building boats and navigating the shallow coastal waters. Small vessels provide a connection to the settlements near Lake Marl."
+    "bio": "During the Beastman War, the founding families of Second Shore lost their old coastal homes. The survivors and their descendants settled along the northern shore of Lormarsh, where the Half-Elven community now makes a living repairing and building boats and navigating the shallow coastal waters. Small vessels provide a connection to the settlements near Lake Marl."
   },
   "Bhol Darum": {
     "population": 35000,
